@@ -1,7 +1,7 @@
 import noImg from "../assets/product-not-found.jpg";
 
 export default function propsCard({ product }) {
-  let domain = "http://82.112.241.233:2007";
+  let domain = "https://store.skyready.online";
   let productImg = domain + product.coverImg?.url;
   return (
     <div className="card bg-white text-gray-900 border shadow-sm">

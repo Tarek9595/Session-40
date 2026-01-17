@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import ProductCard from "../Components/ProductCard";
 
 export default function Shop() {
-  let domain = "http://82.112.241.233:2007";
+  let domain = "https://store.skyready.online";
   const [products, setProducts] = useState([]);
   const [cats, setCats] = useState([]);
   const [activeCategory, setActiveCategory] = useState(null);
