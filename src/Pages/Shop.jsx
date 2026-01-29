@@ -1,9 +1,9 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import ProductCard from "../Components/ProductCard";
+import { domain } from "../Store";
 
 export default function Shop() {
-  let domain = "https://store.skyready.online";
   const [products, setProducts] = useState([]);
   const [cats, setCats] = useState([]);
   const [activeCategory, setActiveCategory] = useState(null);
